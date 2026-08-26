@@ -1,0 +1,10 @@
+# Исходники в полном разрешении и рабочие загрузки — на сайте не используются
+uploads/
+assets/rooms/
+
+# Служебное
+.thumbnail
+_ds/
+.DS_Store
+Thumbs.db
+node_modules/
