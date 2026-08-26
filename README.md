@@ -1,6 +1,6 @@
-# VELLA ONE
+# VELA ONE
 
-Сайт-презентация дизайн-проекта интерьера квартиры **VELLA ONE**.
+Сайт-презентация дизайн-проекта интерьера квартиры **VELA ONE**.
 Студия [Janerke Abat Design](https://instagram.com/janerkeabat_design).
 
 ## Структура
